@@ -3,7 +3,8 @@ const olderNews = [...document.querySelectorAll('.older-news')];
 
 // Without JavaScript, the news archive stays visible and fully readable.
 if (newsToggle && olderNews.length) {
-  olderNews.forEach(item => { item.hidden = true; });
+  const initiallyExpanded = newsToggle.getAttribute('aria-expanded') === 'true';
+  olderNews.forEach(item => { item.hidden = !initiallyExpanded; });
   newsToggle.hidden = false;
   newsToggle.addEventListener('click', () => {
     const expanded = newsToggle.getAttribute('aria-expanded') === 'true';
