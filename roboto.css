@@ -1,0 +1,50 @@
+/* Typography comparison. The Roboto faces are self-hosted in base.css. */
+body {
+  font: 300 16px/1.5 Roboto, sans-serif;
+  color: var(--ink);
+}
+
+.portrait-site h1,
+.portrait-site main > .section h2,
+.portrait-site .community-block > h3,
+.editor-top h2,
+.portrait-site .subtitle {
+  font-family: inherit;
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: normal;
+}
+
+.portrait-site h1 { font-size: 40px; margin-bottom: 4px; }
+.portrait-site h1 span { font-weight: 700; }
+.portrait-site .subtitle { font-size: 18px; line-height: 1.5; }
+.portrait-site main > .section h2 { font-size: 32px; }
+.portrait-site .community-block > h3 { font-size: 24px; }
+
+.portrait-site .bio p,
+.news-list p,
+.paper-content p,
+.experience-row p:not(.date),
+.community-block p,
+.abstract {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.portrait-site .news-list time,
+.portrait-site .date {
+  font: 400 14.4px/1.5 Roboto, sans-serif;
+}
+
+.paper-content h3,
+.experience-row h3 {
+  font: 400 16px/1.5 Roboto, sans-serif;
+  letter-spacing: normal;
+}
+
+.experience-row h3 span { font-weight: 300; }
+.paper-image span { font-size: 12px; font-weight: 700; }
+.social-links a, .cv, .show-more, .paper-links a, .abstract summary,
+.views button, .expand, .reset, .front, .label, .editor-bottom label {
+  font-weight: 400;
+}
