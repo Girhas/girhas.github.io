@@ -15,9 +15,10 @@ From this directory, run `python -m http.server 4173 --bind 127.0.0.1`, then ope
 ## Editing
 
 - `index.html`: biography, news, publications, experience, community, links.
-- `style.css`: desktop, mobile, reduced-motion, and print styles.
-- `site.js`: older-news toggle. Summaries use native HTML details.
-- `assets/`: supplied photos, research figures, self-hosted Roboto, supplied CV.
+- `base.css`, `designs.css` and `portrait.css` define the layout and themes.
+- `news.js` toggles older news. Summaries use native HTML details.
+- `portrait.js` handles the theme, navigation and interactive pose editor. The model in `assets/portrait-model.js` runs in the browser.
+- `assets/` also contains photos, research figures, self-hosted Roboto and the CV.
 
 The old React portfolio was retired separately in `Girhas/react-gh-pages`. This repository contains the approved replacement.
 
