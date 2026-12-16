@@ -1,6 +1,8 @@
 .portrait-site{--bg:#fcfbf8;--ink:#1d2023;--copy:#36393e;--line:#dcdedc;--muted:#5b6269;--blue:#1c54c7;--pop:var(--blue);--hot:#b2411c;--soft:#eeefeb;--plot:#eff2f5;--grid:#b9c4d4;--page:1140px;--radius:8px}
 .portrait-site[data-theme=dark]{--bg:#121617;--ink:#f6f6f1;--copy:#c5ccce;--line:#32393c;--muted:#a2aaae;--blue:#8cbfff;--hot:#ffae82;--soft:#242a2c;--plot:#1c2328;--grid:#4b5964}
-.portrait-site .brand svg{color:var(--ink);width:61px;height:43px}
+.portrait-site .brand{font:300 34px/1 Roboto,sans-serif;letter-spacing:-.045em;gap:0;min-width:44px;min-height:44px}
+.portrait-site .brand span{font-weight:700}
+.portrait-site .brand::after{content:"";width:.15em;height:.15em;background:var(--blue);border-radius:50%;margin:.57em 0 0 .08em}
 .portrait-site .main-nav a[aria-current]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--blue);text-underline-offset:7px;text-decoration-thickness:2px}
 .portrait-site .cv{border-color:var(--ink);border-radius:24px;padding:6px 16px}
 .portrait-site .cv:hover{border-color:var(--blue)}
@@ -47,9 +49,10 @@
 .points g:is(:focus-visible,:hover,.selected) .ring,.demo:not(.edited) .points g[data-id="15"] .ring{opacity:1}
 .points g:is(:focus-visible,:hover,.selected) .pin{stroke-width:8}
 .complete .points .ring{stroke:#ffda48;stroke-width:6}
-.hint{stroke:white;fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 2px 4px #0009)}
-.hint text{font:600 53px "Ink Free","Segoe Print","Bradley Hand",cursive;stroke:#191a18a8;stroke-width:8;paint-order:stroke;fill:white}
-.hint path{filter:drop-shadow(0 2px 3px #151515)}
+/* Connect the label to the upper left of the elbow ring in the portrait viewBox. */
+.plane-svg .hint{stroke:white;stroke-width:1.5;filter:drop-shadow(0 1px 2px #0009)}
+.elbow-cue{position:absolute;left:3%;top:65.58%;transform:translateY(-50%);display:flex;justify-content:flex-end;width:calc(21.34% + 16px);min-width:max-content}
+.elbow-cue span{background:#151b21eb;color:#fff;font:400 14px/1.4 Roboto,sans-serif;white-space:nowrap;padding:6px 11px;border-radius:6px}
 .edited .hint,.demo[data-view="photo"] :is(.hint,.points,.lines,.mini){display:none}
 .mini{pointer-events:none;position:absolute;width:22%;height:36%;right:3%;top:4%;border:1px solid #ffffff85;border-radius:9px;background:#10151be6;box-shadow:0 3px 16px #0002}
 .orbit-hint{position:absolute;right:18px;bottom:15px;color:var(--muted);pointer-events:none;font-size:13px}
@@ -108,7 +111,8 @@ select{height:36px;padding:0 10px;font:inherit;background:var(--bg);color:var(--
  .portrait-site h1{font-size:clamp(56px,15.4vw,76px)}
  .portrait-site .subtitle{font-size:18px}
  .portrait-site .about{gap:21px;padding:28px 0}
- .portrait-site .brand svg{width:46px}
+ .portrait-site .brand{font-size:29px}
+ .elbow-cue span{font-size:12px;padding:5px 8px}
  .portrait-site .view,.views button,.expand{font-size:12px}
  .views button{padding-inline:9px}
  .expand{padding:0;gap:5px}
